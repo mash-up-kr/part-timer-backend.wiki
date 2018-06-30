@@ -9,7 +9,7 @@
       "payDay": "NUMBER",
     },
   },
-  "user": {
+  "users": {
     "$id": {
       "name": "STRING",
       "totalSalary": "NUMBER",
