@@ -81,7 +81,7 @@ POST /api/work
    { "status": "200 : OK" }
 ]
 ```
-400 : BAD REQUEST
+404 : NOT FOUND
 ```
 미구현
 ```
