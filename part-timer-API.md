@@ -68,8 +68,8 @@ POST /api/work
       "userId": 1,
       "workId": 1,
       "date": "2018-06-30",
-      "startTime": "10:00",
-      "endTime": "18:00"
+      "startTime": 1530376846316,
+      "endTime": 1530406846316
    }
 ]
 ```
@@ -96,8 +96,8 @@ parameter|type|description
 userId|int|유저id
 workId|int|알바id
 date|string|일자
-startTime|string|시작시간
-endTime|string|종료시간
+startTime|int|시작시간
+endTime|int|종료시간
 
 ### 월별 급여 정보 가져오기
 
