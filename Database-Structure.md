@@ -19,7 +19,7 @@
     "$month": {
       "$date": {
         "startTime": "NUMBER",
-        "endTime": "NUMBRER",
+        "endTime": "NUMBRER"
       }
     },
   }
