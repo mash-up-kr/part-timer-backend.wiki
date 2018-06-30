@@ -96,8 +96,8 @@ parameter|type|description
 userId|int|유저id
 workId|int|알바id
 date|string|일자
-startTime|int|시작시간
-endTime|int|종료시간
+startTime|int|근무시작시간
+endTime|int|근무종료시간
 
 ### 월별 급여 정보 가져오기
 
@@ -113,13 +113,37 @@ body 없음
 ```json
 [
    {
-      "1":20000,
-      "2":25000,
-      "9":14000,
-      "15":17000,
-      "20":50000,
-      "27":42000,
-      "30":38000
+      "hourlyWage": 7530,
+      "date": {
+         "1": {
+            "startTime": 1530376846316,
+            "endTime": 1530406846316
+         },
+         "2": {
+            "startTime": 1530376846316,
+            "endTime": 1530406846316
+         },
+         "9": {
+            "startTime": 1530376846316,
+            "endTime": 1530406846316
+         },
+         "15": {
+            "startTime": 1530376846316,
+            "endTime": 1530406846316
+         },
+         "20": {
+            "startTime": 1530376846316,
+            "endTime": 1530406846316
+         },
+         "27": {
+            "startTime": 1530376846316,
+            "endTime": 1530406846316
+         },
+         "30": {
+            "startTime": 1530376846316,
+            "endTime": 1530406846316
+         },
+      }
    }
 ]
 ```
@@ -127,4 +151,5 @@ body 없음
 
 parameter|type|description
 ---|---|---
-1~31|int|그날번돈
+hourlyWage|int|시급
+date|json|일자별 근무 시작시간과 종료시간
