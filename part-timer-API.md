@@ -67,7 +67,7 @@ POST /api/work
    {
       "userId": 1,
       "workId": 1,
-      "date": "2018-06-30",
+      "date": 1530376846316,
       "startTime": 1530376846316,
       "endTime": 1530406846316
    }
@@ -95,7 +95,7 @@ parameter|type|description
 ---|---|---
 userId|int|유저id
 workId|int|알바id
-date|string|일자
+date|int|일자
 startTime|int|근무시작시간
 endTime|int|근무종료시간
 
