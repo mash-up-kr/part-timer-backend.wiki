@@ -8,9 +8,8 @@
       "longitude": "STRING",
       "hourlyWage": "NUMBER",
       "payDay": "NUMBER",
-    },
-  ]
-  },
+    }
+  ],
   "users": [
     {
       "$_id": "NUMBER",
@@ -18,14 +17,17 @@
       "totalSalary": "NUMBER",
     },
   ],
-  "workHours": {
-    "$month": {
-      "$_id": "NUMBER",
-      "$date": {
-        "startTime": "NUMBER",
-        "endTime": "NUMBRER"
-      }
-    },
-  }
+  "workHours": [
+    {
+      "month": "NUMBER",
+      "date": [
+        {
+          "$day": "NUMBER",
+          "startTime": "NUMBER",
+          "endTime": "NUMBER"
+        }
+      ]
+    }
+  ]
 }
 ```
