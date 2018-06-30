@@ -2,7 +2,7 @@
 {
   "works": [
     {
-      "$_id": "NUMBER",
+      "_id": "NUMBER",
       "name": "STRING",
       "latitude": "STRING",
       "longitude": "STRING",
@@ -12,7 +12,7 @@
   ],
   "users": [
     {
-      "$_id": "NUMBER",
+      "_id": "NUMBER",
       "name": "STRING",
       "totalSalary": "NUMBER",
     },
@@ -22,7 +22,7 @@
       "month": "NUMBER",
       "date": [
         {
-          "$day": "NUMBER",
+          "day": "NUMBER",
           "startTime": "NUMBER",
           "endTime": "NUMBER"
         }
